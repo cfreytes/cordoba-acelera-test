@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T14:22-03:00",
+ "actualizado": "2026-11-28T22:52-03:00",
  "eventos": [
   {
    "fecha": "2026-11-27",
@@ -11,23 +11,16 @@
   },
   {
    "fecha": "2026-11-28",
-   "titulo": "Elena Roger en concierto",
-   "categoria": "",
-   "lugar": "Teatro del Libertador",
-   "link": ""
-  },
-  {
-   "fecha": "2026-11-28",
    "titulo": "La Música de las ideas",
    "categoria": "",
    "lugar": "Teatro Ciudad de las Artes (Córdoba)",
    "link": "https://ventas.autoentrada.com/events/la-musica-de-las-ideas-2026729-281126-212240"
   },
   {
-   "fecha": "2026-11-29",
-   "titulo": "Soy Luna",
+   "fecha": "2026-11-28",
+   "titulo": "Elena Roger en concierto",
    "categoria": "",
-   "lugar": "Quality Arena (Córdoba)",
+   "lugar": "Teatro del Libertador",
    "link": ""
   },
   {
@@ -37,6 +30,13 @@
    "lugar": "Hotel Quinto Centenario",
    "link": "",
    "fin": "2026-11-30"
+  },
+  {
+   "fecha": "2026-11-29",
+   "titulo": "Soy Luna",
+   "categoria": "",
+   "lugar": "Quality Arena (Córdoba)",
+   "link": ""
   },
   {
    "fecha": "2026-12-02",
@@ -68,14 +68,14 @@
   },
   {
    "fecha": "2026-12-10",
-   "titulo": "Candlelight: Queen vs Abba",
+   "titulo": "Candlelight: Coldplay & Ed Sheeran",
    "categoria": "",
    "lugar": "Studio Theater",
    "link": ""
   },
   {
    "fecha": "2026-12-10",
-   "titulo": "Candlelight: Coldplay & Ed Sheeran",
+   "titulo": "Candlelight: Queen vs Abba",
    "categoria": "",
    "lugar": "Studio Theater",
    "link": ""
@@ -139,9 +139,14 @@
  ],
  "a_revisar": [
   {
-   "fecha_cargada": "0206-07-04",
-   "titulo": "Adrián Abonizio - Laboratorio de canciones",
-   "lugar": "Medio Tono Club de Música"
+   "fecha_cargada": "1969-12-31",
+   "titulo": "",
+   "lugar": ""
+  },
+  {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "",
+   "lugar": ""
   },
   {
    "fecha_cargada": "0323-01-01",
@@ -169,13 +174,28 @@
    "lugar": ""
   },
   {
-   "fecha_cargada": "0122-01-01",
+   "fecha_cargada": "1955-01-01",
    "titulo": "",
-   "lugar": "HOYTejiendo arte en el Tejeda"
+   "lugar": "ESPACIO CULTURAL MUSEO DE LAS MUJERES"
+  },
+  {
+   "fecha_cargada": "0206-07-04",
+   "titulo": "Adrián Abonizio - Laboratorio de canciones",
+   "lugar": "Medio Tono Club de Música"
   },
   {
    "fecha_cargada": "1969-12-31",
    "titulo": "",
+   "lugar": ""
+  },
+  {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "#REF!",
+   "lugar": ""
+  },
+  {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "#ERROR!",
    "lugar": ""
   },
   {
@@ -184,13 +204,23 @@
    "lugar": "El Tigueraje – Segunda Edición con Anita B Queen"
   },
   {
-   "fecha_cargada": "0651-03-01",
-   "titulo": "TCB-EFDF11B8",
-   "lugar": "Tropicante Infernal – Peña en Club Paraguay"
+   "fecha_cargada": "0206-07-23",
+   "titulo": "Candlelight: Coldplay & Ed Sheeran",
+   "lugar": "Studio Theater"
+  },
+  {
+   "fecha_cargada": "0299-01-01",
+   "titulo": "FCF-B0424701",
+   "lugar": "Charla informativa sobre Movilidad Estudiantil Internacional y Doble Titulación."
+  },
+  {
+   "fecha_cargada": "0122-01-01",
+   "titulo": "",
+   "lugar": "HOYTejiendo arte en el Tejeda"
   },
   {
    "fecha_cargada": "1969-12-31",
-   "titulo": "Gabriel Rolon \"Palabra Plena\"",
+   "titulo": "",
    "lugar": ""
   },
   {
@@ -204,48 +234,18 @@
    "lugar": "HOYTaller Moto Puma: Carburación y puesta a punto"
   },
   {
-   "fecha_cargada": "1955-01-01",
-   "titulo": "",
-   "lugar": "ESPACIO CULTURAL MUSEO DE LAS MUJERES"
-  },
-  {
    "fecha_cargada": "1969-12-31",
-   "titulo": "",
+   "titulo": "Gabriel Rolon \"Palabra Plena\"",
    "lugar": ""
   },
   {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "#ERROR!",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "0299-01-01",
-   "titulo": "FCF-B0424701",
-   "lugar": "Charla informativa sobre Movilidad Estudiantil Internacional y Doble Titulación."
-  },
-  {
-   "fecha_cargada": "0206-07-23",
-   "titulo": "Candlelight: Coldplay & Ed Sheeran",
-   "lugar": "Studio Theater"
+   "fecha_cargada": "0651-03-01",
+   "titulo": "TCB-EFDF11B8",
+   "lugar": "Tropicante Infernal – Peña en Club Paraguay"
   },
   {
    "fecha_cargada": "1969-12-31",
    "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "#REF!",
    "lugar": ""
   },
   {
