@@ -1078,7 +1078,7 @@
     var root = $('nx-root');
     var canal = (data && data.canal) || PROGRAMA.canal;
     var vids = (data && data.videos) || [];
-    var foot = '<div class="nexus-foot"><p>Nuevas entrevistas cada 15 días. La biblioteca completa está en el canal de YouTube de Invest Córdoba.</p><a class="btn btn-primary" href="' + esc(canal) + '" target="_blank" rel="noopener">Ver todas las entrevistas en YouTube</a></div>';
+    var foot = '<div class="nexus-foot"><p>La biblioteca completa está en el canal de YouTube de Invest Córdoba.</p><a class="btn btn-primary" href="' + esc(canal) + '" target="_blank" rel="noopener">Ver todas las entrevistas en YouTube</a></div>';
     if (!vids.length) {
       root.innerHTML = '<div class="state"><b>Las entrevistas están en el canal de YouTube de Invest Córdoba.</b><a class="btn btn-primary" style="margin-top:16px" href="' + esc(canal) + '" target="_blank" rel="noopener">Ver las entrevistas</a></div>';
       return;
