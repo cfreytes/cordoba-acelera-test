@@ -1,0 +1,965 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Invest Córdoba Capital · Córdoba Acelera</title>
+<meta name="description" content="Invest Córdoba Capital: Guía del Inversor, Guía de Servicios e Invest Nexus. El programa de atracción de inversiones de Córdoba Acelera.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+<style>
+/* Todo el estilo vive dentro de #inv para no chocar con el tema de WordPress */
+#inv{
+  --bg:#FFFFFF; --ink:#1D1D1B; --surface:#F7F5F2; --surface-2:#EFECE7; --line:#E5E1DA;
+  --text:#1D1D1B; --muted:#55534E; --soft:#86837C;
+  --orange:#EC6907; --orange-hi:#C45A06; --orange-wash:rgba(236,105,7,.10);
+  --blue:#3D8FD1; --blue-hi:#2A6FA8; --blue-wash:rgba(61,143,209,.10); --green:#6BAF4A;
+  --radius-l:22px; --radius-m:14px; --radius-s:8px;
+  color-scheme:light;
+  background:var(--bg); color:var(--text);
+  font-family:Montserrat, "Helvetica Neue", Arial, sans-serif;
+  font-size:16px; line-height:1.55; -webkit-font-smoothing:antialiased;
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+#inv *,#inv *::before,#inv *::after{box-sizing:border-box}
+#inv a{color:inherit}
+#inv button,#inv input,#inv select{font-family:inherit}
+#inv button{cursor:pointer}
+#inv img{max-width:100%}
+#inv :focus-visible{outline:2px solid var(--orange-hi);outline-offset:3px;border-radius:6px}
+#inv .wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+#inv h1,#inv h2,#inv h3,#inv h4,#inv p,#inv ul,#inv ol{margin:0}
+#inv [hidden]{display:none !important}
+#inv input[type=search]::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+#inv .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#inv section[id]{scroll-margin-top:84px}
+
+/* Barra superior */
+#inv .bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rgba(255,255,255,.93);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+#inv .bar .wrap{display:flex;align-items:center;gap:24px;min-height:68px}
+#inv .brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+#inv .brand-mark{width:26px;height:26px;border-radius:50%;border:2px solid var(--blue);position:relative}
+#inv .brand-mark::after{content:"";position:absolute;inset:6px;border-radius:50%;background:var(--orange)}
+#inv .brand b{font-weight:800;font-size:16px;letter-spacing:-.01em;display:block;line-height:1.2}
+#inv .brand span span{font-weight:500;font-size:13px;color:var(--muted);display:block;line-height:1.2}
+#inv .back-ca{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-size:13px;font-weight:700;color:var(--muted);padding:8px 14px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+#inv .back-ca:hover{border-color:var(--orange);color:var(--text)}
+#inv .back-ca svg{width:15px;height:15px}
+#inv .nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+#inv .nav::-webkit-scrollbar{display:none}
+#inv .nav a{white-space:nowrap;text-decoration:none;font-size:14px;font-weight:600;color:var(--muted);padding:10px 14px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+#inv .nav a:hover{color:var(--text);background:var(--surface)}
+#inv .nav a[aria-current="true"]{color:var(--ink);background:var(--orange)}
+
+/* Tipografía y botones */
+#inv .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--blue-hi)}
+#inv .eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--blue)}
+#inv .display{font-size:clamp(40px,5.4vw,70px);line-height:.98;font-weight:800;letter-spacing:-.045em}
+#inv .display em{font-style:normal;background:linear-gradient(var(--orange),var(--orange)) no-repeat 0 92%/100% .14em;padding-bottom:.04em}
+#inv .h-l{font-size:clamp(28px,3.4vw,44px);line-height:1.06;font-weight:800;letter-spacing:-.032em}
+#inv .h-m{font-size:22px;line-height:1.2;font-weight:700;letter-spacing:-.015em}
+#inv .lead{font-size:19px;color:#3A3936;max-width:58ch}
+#inv .body{font-size:16px;color:var(--muted);max-width:68ch}
+#inv .sec-label{font-size:14px;font-weight:700;color:var(--orange-hi);margin-bottom:12px}
+#inv .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:1px solid transparent;transition:background .15s,border-color .15s;background:none}
+#inv .btn-primary{background:var(--orange);color:var(--ink)}
+#inv .btn-primary:hover{background:var(--orange-hi)}
+#inv .btn-ghost{border-color:#CFCAC2;color:var(--text)}
+#inv .btn-ghost:hover{border-color:var(--orange)}
+#inv .btn-light{border-color:rgba(255,255,255,.5);color:#fff}
+#inv .btn-light:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+#inv .btn-sm{min-height:40px;padding:8px 16px;font-size:13.5px}
+#inv .btn svg{width:18px;height:18px;flex:none}
+
+/* Héroe del programa */
+#inv .hero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:center;padding:72px 0 64px}
+#inv .hero-copy{display:flex;flex-direction:column;gap:24px}
+#inv .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+#inv .hero-figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-radius:var(--radius-l);overflow:hidden;background:var(--surface);border:1px solid var(--line)}
+#inv .hero-fig{padding:28px 26px;display:flex;flex-direction:column;gap:6px;min-height:150px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+#inv .hero-fig:nth-child(2n){border-right:0}
+#inv .hero-fig:nth-last-child(-n+2){border-bottom:0}
+#inv .hero-fig strong{font-size:clamp(28px,3vw,38px);font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--ink)}
+#inv .hero-fig em{font-style:normal;font-size:13px;font-weight:700;color:var(--orange-hi)}
+#inv .hero-fig span{font-size:14px;font-weight:600;color:var(--muted);line-height:1.35}
+#inv .hero-fig.sk strong,#inv .hero-fig.sk span{background:var(--surface-2);color:transparent;border-radius:6px}
+#inv .hero-note{font-size:12.5px;color:var(--soft);margin-top:10px}
+
+#inv .goals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding-bottom:24px}
+#inv .goal{border-top:3px solid var(--ink);padding:20px 4px 0;display:flex;flex-direction:column;gap:10px}
+#inv .goal:nth-child(1){border-color:var(--orange)}
+#inv .goal:nth-child(2){border-color:var(--blue)}
+#inv .goal:nth-child(3){border-color:var(--green)}
+#inv .goal .n{font-size:13px;font-weight:800;color:var(--soft)}
+#inv .goal h3{font-size:19px;font-weight:800;letter-spacing:-.015em;line-height:1.2}
+#inv .goal p{font-size:15px;color:var(--muted)}
+
+/* Encabezado de cada guía */
+#inv .block{padding:104px 0 0}
+#inv .block-head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px;align-items:end;margin-bottom:32px}
+#inv .block-head .body{margin-top:16px}
+#inv .block-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+
+/* Pestañas */
+#inv .tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:6px;background:var(--surface);border-radius:999px;border:1px solid var(--line);margin-bottom:28px;width:max-content;max-width:100%}
+#inv .tabs::-webkit-scrollbar{display:none}
+#inv .tab{white-space:nowrap;border:0;background:none;padding:10px 18px;min-height:42px;border-radius:999px;font-size:14px;font-weight:600;color:var(--muted)}
+#inv .tab:hover{color:var(--text);background:#fff}
+#inv .tab[aria-selected="true"]{background:var(--ink);color:#fff}
+#inv .tab .c{font-size:12px;font-weight:700;opacity:.65;margin-left:6px}
+
+/* Chips de filtro */
+#inv .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+#inv .chip{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:13.5px;font-weight:600;color:#3A3936}
+#inv .chip:hover{border-color:var(--orange)}
+#inv .chip[aria-pressed="true"]{background:var(--orange);border-color:var(--orange);color:var(--ink);font-weight:700}
+#inv .chip .c{font-size:12px;font-weight:700;color:var(--soft)}
+#inv .chip[aria-pressed="true"] .c{color:var(--ink);opacity:.7}
+
+/* Lector de capítulos */
+#inv .reader{display:grid;grid-template-columns:300px minmax(0,1fr);gap:40px;align-items:start}
+#inv .toc{position:sticky;top:88px;max-height:calc(100vh - 110px);overflow:auto;border:1px solid var(--line);border-radius:var(--radius-m);padding:8px;scrollbar-width:thin}
+#inv .toc h4{font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--soft);padding:14px 12px 6px}
+#inv .toc button{display:flex;gap:10px;width:100%;text-align:left;border:0;background:none;padding:9px 12px;border-radius:10px;font-size:14px;font-weight:600;color:#3A3936;line-height:1.3}
+#inv .toc button .n{color:var(--soft);font-weight:700;min-width:18px}
+#inv .toc button:hover{background:var(--surface)}
+#inv .toc button[aria-current="true"]{background:var(--orange-wash);color:var(--orange-hi)}
+#inv .toc button[aria-current="true"] .n{color:var(--orange-hi)}
+#inv .toc-select{display:none;width:100%;min-height:48px;border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:15px;font-weight:600;background:#fff;margin-bottom:20px}
+#inv .chapter{max-width:760px}
+#inv .chapter .kicker{font-size:13px;font-weight:700;color:var(--blue-hi);margin-bottom:10px}
+#inv .chapter h3.ch-title{font-size:clamp(26px,2.8vw,36px);font-weight:800;letter-spacing:-.03em;line-height:1.1;margin-bottom:24px}
+#inv .chapter p{font-size:16.5px;line-height:1.7;color:#2E2D2A;margin-bottom:16px}
+#inv .chapter h4{font-size:19px;font-weight:800;letter-spacing:-.015em;line-height:1.3;margin:30px 0 12px}
+#inv .chapter sup a{color:var(--orange-hi);font-weight:700;text-decoration:none;font-size:11px;padding:0 1px}
+#inv .datos{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius-m);overflow:hidden;margin:24px 0 28px}
+#inv .dato{background:#fff;padding:18px 18px 16px;display:flex;flex-direction:column;gap:6px}
+#inv .dato strong{font-size:24px;font-weight:800;letter-spacing:-.03em;line-height:1.05;color:var(--ink)}
+#inv .dato span{font-size:13px;color:var(--muted);line-height:1.35}
+#inv .callout{border-left:4px solid var(--blue);background:var(--blue-wash);border-radius:0 var(--radius-m) var(--radius-m) 0;padding:18px 22px;font-size:15.5px;line-height:1.6;color:#23303A;margin:18px 0}
+#inv .ch-sources{margin-top:36px;padding-top:20px;border-top:1px solid var(--line)}
+#inv .ch-sources summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--muted);min-height:40px;display:flex;align-items:center}
+#inv .ch-sources ol{padding-left:0;list-style:none;display:flex;flex-direction:column;gap:8px;margin-top:10px}
+#inv .ch-sources li{font-size:13px;color:var(--muted);line-height:1.5;display:grid;grid-template-columns:34px minmax(0,1fr);word-break:break-word}
+#inv .ch-sources li b{color:var(--orange-hi)}
+#inv .ch-sources li:target{background:var(--orange-wash);border-radius:6px}
+#inv .ch-nav{display:flex;justify-content:space-between;gap:12px;margin-top:32px;flex-wrap:wrap}
+
+/* Indicadores */
+#inv .kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+#inv .kpi{border:1px solid var(--line);border-radius:var(--radius-m);padding:22px 22px 20px;display:flex;flex-direction:column;gap:8px;background:#fff}
+#inv .kpi .eje{font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--blue-hi)}
+#inv .kpi strong{font-size:30px;font-weight:800;letter-spacing:-.04em;line-height:1}
+#inv .kpi strong small{font-size:14px;font-weight:700;letter-spacing:0;color:var(--orange-hi);margin-left:6px}
+#inv .kpi h4{font-size:15px;font-weight:700;line-height:1.3}
+#inv .kpi p{font-size:13.5px;color:var(--muted);line-height:1.45}
+
+/* Sectores */
+#inv .totals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--ink);color:#fff;border-radius:var(--radius-l);margin-bottom:18px;overflow:hidden}
+#inv .totals div{padding:24px 28px;border-right:1px solid rgba(255,255,255,.12)}
+#inv .totals div:last-child{border-right:0}
+#inv .totals strong{display:block;font-size:34px;font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--orange)}
+#inv .totals span{font-size:14px;font-weight:600;opacity:.85}
+#inv .sectors{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px}
+#inv .sector{border:1px solid var(--line);border-radius:var(--radius-m);padding:22px;display:flex;flex-direction:column;gap:14px;background:#fff}
+#inv .sector h4{font-size:19px;font-weight:800;letter-spacing:-.015em;line-height:1.2}
+#inv .sector .nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#inv .sector .nums div{background:var(--surface);border-radius:10px;padding:10px 12px}
+#inv .sector .nums b{display:block;font-size:19px;font-weight:800;letter-spacing:-.02em}
+#inv .sector .nums span{font-size:11.5px;font-weight:600;color:var(--muted)}
+#inv .sector p{font-size:14px;color:var(--muted);line-height:1.5}
+#inv .sector .cl{font-size:13px;font-weight:700;color:var(--blue-hi)}
+
+/* Proyectos */
+#inv .projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px}
+#inv .project{border:1px solid var(--line);border-radius:var(--radius-m);padding:22px;display:flex;flex-direction:column;gap:10px}
+#inv .project .top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+#inv .badge{display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;background:var(--surface);color:var(--muted);white-space:nowrap}
+#inv .badge.go{background:rgba(107,175,74,.14);color:#3F7A25}
+#inv .badge.wip{background:var(--orange-wash);color:var(--orange-hi)}
+#inv .project h4{font-size:18px;font-weight:800;letter-spacing:-.015em;line-height:1.25}
+#inv .project .monto{font-size:20px;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+#inv .project dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:13.5px;margin:0}
+#inv .project dt{color:var(--soft);font-weight:600}
+#inv .project dd{margin:0;color:#3A3936}
+#inv .project p{font-size:14px;color:var(--muted);line-height:1.5}
+
+/* Incentivos */
+#inv .acc{border-top:1px solid var(--line)}
+#inv .acc details{border-bottom:1px solid var(--line)}
+#inv .acc summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:16px;align-items:center;padding:18px 4px;min-height:64px}
+#inv .acc summary::-webkit-details-marker{display:none}
+#inv .acc summary .lvl{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--blue-hi)}
+#inv .acc summary h4{font-size:17px;font-weight:700;line-height:1.3}
+#inv .acc summary h4 small{display:block;font-size:13px;font-weight:600;color:var(--soft);margin-top:2px}
+#inv .acc summary .pm{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:transform .2s}
+#inv .acc summary .pm::before{content:"";width:8px;height:8px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg) translate(-1px,-1px)}
+#inv .acc details[open] summary .pm{transform:rotate(180deg)}
+#inv .acc summary:hover h4{color:var(--orange-hi)}
+#inv .acc .inner{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding:0 4px 24px 130px}
+#inv .acc .inner b{display:block;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--soft);margin-bottom:6px}
+#inv .acc .inner p{font-size:14.5px;color:#3A3936;line-height:1.55}
+
+/* Reconocimientos */
+#inv .timeline{list-style:none;padding:0;display:flex;flex-direction:column}
+#inv .timeline li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:24px;padding:22px 0;border-top:1px solid var(--line)}
+#inv .timeline .y{font-size:26px;font-weight:800;letter-spacing:-.03em;color:var(--orange)}
+#inv .timeline h4{font-size:18px;font-weight:800;letter-spacing:-.015em;line-height:1.25}
+#inv .timeline .who{font-size:13.5px;font-weight:600;color:var(--blue-hi);margin:4px 0 8px}
+#inv .timeline p{font-size:14.5px;color:var(--muted);max-width:80ch}
+#inv .timeline .pos{display:inline-flex;margin-top:10px}
+
+/* Guía de servicios */
+#inv .svc-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:18px}
+#inv .search{position:relative;flex:1 1 360px}
+#inv .search svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--soft)}
+#inv .search input{width:100%;min-height:52px;border:1px solid var(--line);border-radius:999px;padding:12px 44px 12px 46px;font-size:15px;background:var(--surface);color:var(--text)}
+#inv .search input:focus{outline:none;border-color:var(--orange);background:#fff}
+#inv .search .x{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:0;background:none;color:var(--muted);display:none;font-size:20px;line-height:1}
+#inv .search .x.on{display:block}
+#inv .svc-layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:28px;align-items:start}
+#inv .cat-list{position:sticky;top:88px;max-height:calc(100vh - 110px);overflow:auto;border:1px solid var(--line);border-radius:var(--radius-m);padding:8px;scrollbar-width:thin}
+#inv .cat-list button{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;text-align:left;border:0;background:none;padding:10px 12px;border-radius:10px;font-size:13.5px;font-weight:600;color:#3A3936;line-height:1.3}
+#inv .cat-list button:hover{background:var(--surface)}
+#inv .cat-list button[aria-pressed="true"]{background:var(--orange-wash);color:var(--orange-hi);font-weight:700}
+#inv .cat-list button .c{flex:none;font-size:12px;font-weight:700;background:var(--surface);color:var(--muted);padding:2px 8px;border-radius:999px}
+#inv .cat-list button[aria-pressed="true"] .c{background:var(--orange);color:var(--ink)}
+#inv .cat-list button.zero{opacity:.45}
+#inv .cat-select{display:none;width:100%;min-height:48px;border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:15px;font-weight:600;background:#fff;margin-bottom:16px}
+#inv .cards{grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+#inv .subchips{margin-bottom:18px}
+#inv .subchips .chip{min-height:34px;padding:6px 14px;font-size:13px}
+#inv .svc-meta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+#inv .svc-meta .count{font-size:15px;font-weight:700}
+#inv .svc-meta .count span{color:var(--soft);font-weight:600}
+#inv .linkbtn{border:0;background:none;padding:8px 4px;font-size:14px;font-weight:700;color:var(--orange-hi);display:inline-flex;align-items:center;gap:6px;text-decoration:none;min-height:40px}
+#inv .linkbtn:hover{text-decoration:underline}
+#inv .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+#inv .card{border:1px solid var(--line);border-radius:var(--radius-m);padding:20px;display:flex;flex-direction:column;gap:10px;background:#fff;transition:border-color .15s,box-shadow .15s}
+#inv .card:hover{border-color:rgba(236,105,7,.5);box-shadow:0 8px 24px rgba(29,29,27,.06)}
+#inv .card .rubro{align-self:flex-start;font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--orange-hi);background:var(--orange-wash);padding:4px 9px;border-radius:6px}
+#inv .card h4{font-size:17px;font-weight:800;letter-spacing:-.01em;line-height:1.25}
+#inv .card .cat{font-size:12.5px;font-weight:600;color:var(--soft);margin-top:-4px}
+#inv .card .desc{font-size:14px;color:var(--muted);line-height:1.5;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+#inv .card .desc.open{display:block}
+#inv .card .more{align-self:flex-start;border:0;background:none;padding:0;font-size:13px;font-weight:700;color:var(--orange-hi);min-height:28px}
+#inv .card .contact{margin-top:auto;border-top:1px solid var(--line);padding-top:12px;display:flex;flex-direction:column;gap:6px;font-size:13.5px}
+#inv .card .row{display:grid;grid-template-columns:18px minmax(0,1fr);gap:8px;align-items:start;line-height:1.4;word-break:break-word}
+#inv .card .row svg{width:15px;height:15px;color:var(--orange);margin-top:2px}
+#inv .card .row a{text-decoration:none;font-weight:600;color:#2E2D2A}
+#inv .card .row a:hover{color:var(--orange-hi);text-decoration:underline}
+#inv .card .row .note{color:var(--soft)}
+#inv .card mark{background:rgba(236,105,7,.22);color:inherit;border-radius:3px;padding:0 1px}
+#inv .load-more{display:flex;justify-content:center;margin-top:24px}
+
+/* Estados */
+#inv .state{border:1px dashed #CFCAC2;border-radius:var(--radius-m);padding:36px 24px;text-align:center;color:var(--muted);font-size:15px}
+#inv .state b{display:block;color:var(--text);font-size:17px;margin-bottom:6px}
+#inv .loading{display:flex;align-items:center;justify-content:center;gap:12px;padding:48px 0;color:var(--soft);font-size:14px;font-weight:600}
+#inv .loading::before{content:"";width:18px;height:18px;border-radius:50%;border:2px solid var(--line);border-top-color:var(--orange);animation:invSpin .8s linear infinite}
+@keyframes invSpin{to{transform:rotate(360deg)}}
+#inv .src-note{font-size:12.5px;color:var(--soft);margin-top:18px}
+
+/* Invest Nexus */
+#inv .nexus{margin-top:112px;background:var(--ink);color:#fff;padding:88px 0 96px}
+#inv .nexus .sec-label{color:#FFB37A}
+#inv .nexus .body{color:rgba(255,255,255,.75)}
+#inv .vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:8px}
+#inv .vid{display:flex;flex-direction:column;gap:12px}
+#inv .vid .frame{position:relative;aspect-ratio:16/9;border-radius:var(--radius-m);overflow:hidden;background:#2B2B28;border:0;padding:0;width:100%;display:block}
+#inv .vid .frame img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s,opacity .2s}
+#inv .vid .frame:hover img{transform:scale(1.03);opacity:.85}
+#inv .vid .frame .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:var(--orange);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+#inv .vid .frame .play::before{content:"";border-left:18px solid var(--ink);border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
+#inv .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#inv .vid h4{font-size:16.5px;font-weight:700;line-height:1.35}
+#inv .vid .d{font-size:13px;color:rgba(255,255,255,.6);font-weight:600}
+#inv .vid.big{grid-column:span 2;grid-row:span 2}
+#inv .vid.big h4{font-size:21px;font-weight:800;letter-spacing:-.015em}
+#inv .nexus-empty{border:1px dashed rgba(255,255,255,.3);border-radius:var(--radius-l);padding:40px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+#inv .nexus-empty p{max-width:56ch;color:rgba(255,255,255,.8)}
+#inv .nexus-foot{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-top:36px;padding-top:28px;border-top:1px solid rgba(255,255,255,.14)}
+#inv .nexus-foot p{font-size:14px;color:rgba(255,255,255,.65)}
+
+/* Cierre y pie */
+#inv .close{background:var(--orange);color:var(--ink);padding:72px 0}
+#inv .close .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:28px}
+#inv .close h2{font-size:clamp(26px,3vw,38px);font-weight:800;letter-spacing:-.035em;line-height:1.05;max-width:20ch}
+#inv .close p{font-size:16px;font-weight:600;max-width:52ch;margin-top:10px}
+#inv .close .actions{display:flex;flex-wrap:wrap;gap:12px}
+#inv .close .btn-primary{background:var(--ink);color:#fff}
+#inv .close .btn-primary:hover{background:#000}
+#inv .close .btn-ghost{border-color:rgba(29,29,27,.45)}
+#inv .close .btn-ghost:hover{border-color:var(--ink)}
+#inv .foot{padding:28px 0 36px;font-size:13.5px;color:var(--muted)}
+#inv .foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+@media (max-width:1080px){
+  #inv .goals{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}
+  #inv .acc .inner{padding-left:4px;grid-template-columns:1fr}
+}
+@media (max-width:960px){
+  #inv .wrap{padding:0 24px}
+  #inv .hero,#inv .block-head{grid-template-columns:1fr;gap:32px}
+  #inv .block-actions{justify-content:flex-start}
+  #inv .reader{grid-template-columns:1fr;gap:0}
+  #inv .toc{display:none}
+  #inv .toc-select{display:block}
+  #inv .svc-layout{grid-template-columns:1fr}
+  #inv .cat-list{display:none}
+  #inv .cat-select{display:block}
+  #inv .vids{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #inv .vid.big{grid-column:span 2;grid-row:auto}
+  #inv .nav{display:none}
+  #inv .bar .wrap{justify-content:space-between}
+}
+@media (max-width:640px){
+  #inv .wrap{padding:0 18px}
+  #inv .hero{padding:44px 0 40px}
+  #inv .goals{grid-template-columns:1fr}
+  #inv .block{padding-top:80px}
+  #inv .totals{grid-template-columns:1fr}
+  #inv .totals div{border-right:0;border-bottom:1px solid rgba(255,255,255,.12)}
+  #inv .sectors,#inv .projects,#inv .cards{grid-template-columns:1fr}
+  #inv .vids{grid-template-columns:1fr}
+  #inv .vid.big{grid-column:auto}
+  #inv .acc summary{grid-template-columns:minmax(0,1fr) auto}
+  #inv .acc summary .lvl{grid-column:1/-1;margin-bottom:-10px}
+  #inv .timeline li{grid-template-columns:1fr;gap:6px}
+  #inv .back-ca{font-size:0;gap:0;padding:8px 10px}
+  #inv .back-ca svg{width:16px;height:16px}
+  #inv .hero-fig{padding:20px 18px;min-height:120px}
+}
+@media (prefers-reduced-motion:reduce){#inv *{animation:none !important;transition:none !important}}
+</style>
+</head>
+<body style="margin:0;background:#FFFFFF">
+
+<div id="inv">
+  <header class="bar">
+    <div class="wrap">
+      <a class="brand" href="#programa" aria-label="Invest Córdoba Capital, inicio">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span><b>Invest Córdoba Capital</b><span>Córdoba Acelera</span></span>
+      </a>
+      <nav class="nav" aria-label="Secciones de Invest Córdoba Capital">
+        <a href="#programa" data-nav="programa">El programa</a>
+        <a href="#guia-inversor" data-nav="guia-inversor">Guía del Inversor</a>
+        <a href="#guia-servicios" data-nav="guia-servicios">Guía de Servicios</a>
+        <a href="#invest-nexus" data-nav="invest-nexus">Invest Nexus</a>
+      </nav>
+      <a class="back-ca" href="../" aria-label="Volver a Córdoba Acelera"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Córdoba Acelera</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ EL PROGRAMA ============ -->
+    <section id="programa" aria-labelledby="inv-h1">
+      <div class="wrap">
+        <div class="hero">
+          <div class="hero-copy">
+            <span class="eyebrow" id="inv-eyebrow"></span>
+            <h1 class="display" id="inv-h1"></h1>
+            <p class="lead" id="inv-lead"></p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#guia-inversor">Ver la Guía del Inversor</a>
+              <a class="btn btn-ghost" href="#guia-servicios">Buscar un servicio</a>
+            </div>
+          </div>
+          <div>
+            <div class="hero-figs" id="inv-hero-figs" aria-label="Córdoba Capital en cifras">
+              <div class="hero-fig sk"><strong>000.000</strong><span>Cargando cifra</span></div>
+              <div class="hero-fig sk"><strong>000.000</strong><span>Cargando cifra</span></div>
+              <div class="hero-fig sk"><strong>000.000</strong><span>Cargando cifra</span></div>
+              <div class="hero-fig sk"><strong>000.000</strong><span>Cargando cifra</span></div>
+            </div>
+            <p class="hero-note">Datos de la Guía del Inversor 2026.</p>
+          </div>
+        </div>
+        <div class="sec-label">Objetivos del programa</div>
+        <div class="goals" id="inv-goals"></div>
+      </div>
+    </section>
+
+    <!-- ============ GUÍA DEL INVERSOR ============ -->
+    <section id="guia-inversor" class="block" aria-labelledby="gi-title">
+      <div class="wrap">
+        <div class="block-head">
+          <div>
+            <div class="sec-label">Guía del Inversor 2026</div>
+            <h2 class="h-l" id="gi-title">Todo lo que necesitás saber para evaluar una inversión en Córdoba</h2>
+            <p class="body">Perfil económico, talento, conectividad, sectores estratégicos, proyectos en marcha e incentivos nacionales, provinciales y municipales. Leela por capítulos o consultá los datos.</p>
+          </div>
+          <div class="block-actions">
+            <a class="btn btn-ghost btn-sm" id="gi-xlsx" href="#" download>Descargar datos (Excel)</a>
+          </div>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Contenido de la Guía del Inversor" id="gi-tabs"></div>
+        <div id="gi-panel" role="tabpanel" tabindex="-1"><div class="loading">Cargando la Guía del Inversor</div></div>
+      </div>
+    </section>
+
+    <!-- ============ GUÍA DE SERVICIOS ============ -->
+    <section id="guia-servicios" class="block" aria-labelledby="gs-title">
+      <div class="wrap">
+        <div class="block-head">
+          <div>
+            <div class="sec-label">Guía de Servicios para el Inversor</div>
+            <h2 class="h-l" id="gs-title">Los contactos para instalarte y operar en Córdoba</h2>
+            <p class="body">Agencias, parques industriales, estudios legales y contables, comercio exterior, finanzas, logística, energía, construcción, tecnología, clusters y colegios profesionales de la ciudad.</p>
+          </div>
+          <div class="block-actions">
+            <a class="btn btn-ghost btn-sm" id="gs-xlsx" href="#" download>Descargar directorio (Excel)</a>
+          </div>
+        </div>
+        <div id="gs-root"><div class="loading">Cargando la Guía de Servicios</div></div>
+      </div>
+    </section>
+
+    <!-- ============ INVEST NEXUS ============ -->
+    <section id="invest-nexus" class="nexus" aria-labelledby="nx-title">
+      <div class="wrap">
+        <div class="block-head">
+          <div>
+            <div class="sec-label">Invest Nexus</div>
+            <h2 class="h-l" id="nx-title">Conversaciones sobre invertir y hacer negocios en Córdoba</h2>
+            <p class="body" id="nx-body"></p>
+          </div>
+          <div class="block-actions">
+            <a class="btn btn-light btn-sm" id="nx-canal" href="#" target="_blank" rel="noopener">Ir al canal de YouTube</a>
+          </div>
+        </div>
+        <div id="nx-root"><div class="loading" style="color:rgba(255,255,255,.6)">Cargando entrevistas</div></div>
+      </div>
+    </section>
+  </main>
+
+  <section class="close" aria-labelledby="inv-contact">
+    <div class="wrap">
+      <div>
+        <h2 id="inv-contact">¿Estás evaluando invertir en Córdoba?</h2>
+        <p>Te acompañamos a evaluar tu proyecto y te conectamos con los actores clave de tu sector.</p>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" id="inv-mail" href="#">Escribir a Invest Córdoba</a>
+        <a class="btn btn-ghost" id="inv-linkedin" href="#" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+  <footer class="foot">
+    <div class="wrap">
+      <a href="../" style="text-decoration:none">Córdoba Acelera, Municipalidad de Córdoba</a>
+      <span>Invest Córdoba Capital</span>
+    </div>
+  </footer>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.mini.min.js"></script>
+<script>
+(function () {
+  /* =========================================================
+     TEXTOS DEL PROGRAMA. Se editan acá.
+     Los datos de las guías NO se editan acá: viven en los Excel
+     de la carpeta datos/ (ver la hoja LEEME de cada archivo).
+     Los videos de Invest Nexus se actualizan solos todos los días
+     (nexus/videos.json, lo escribe GitHub).
+     ========================================================= */
+  var PROGRAMA = {
+    eyebrow: 'Programa de Córdoba Acelera',
+    titulo: 'Invest Córdoba <em>Capital</em>',
+    descripcion: 'Invest Córdoba Capital es el programa de promoción y atracción de inversiones de Córdoba Acelera. Acompañamos a empresas e inversores que evalúan instalarse o crecer en la ciudad: les damos información confiable, los conectamos con los actores clave de su sector y facilitamos su llegada.',
+    objetivos: [
+      { t: 'Atraer inversiones', d: 'Posicionar a Córdoba Capital como destino de inversiones productivas y de negocios, en el país y en el mundo.' },
+      { t: 'Acompañar al inversor', d: 'Asesorar en cada etapa: análisis de oportunidades, visitas a la ciudad, búsqueda de sitio e instalación (soft landing).' },
+      { t: 'Conectar con el ecosistema', d: 'Vincular a cada proyecto con empresas, clusters, universidades, cámaras y organismos públicos de su sector.' },
+      { t: 'Generar información', d: 'Producir y abrir información para decidir: la Guía del Inversor, la Guía de Servicios y la biblioteca de entrevistas Invest Nexus.' }
+    ],
+    nexus: 'Un ciclo de entrevistas con referentes del ámbito empresarial, académico y gubernamental. Juntos construimos una biblioteca de consulta sobre Córdoba y su entorno productivo.',
+    email: 'consultas@investcordoba.com',
+    asuntoEmail: 'Quiero recibir asesoramiento',
+    linkedin: 'https://www.linkedin.com/showcase/invest-c%C3%B3rdoba-capital',
+    canal: 'https://www.youtube.com/@InvestCordoba'
+  };
+
+  /* Archivos de datos (rutas relativas a esta página) */
+  var ARCHIVOS = {
+    inversor: 'datos/guia_inversor.xlsx',
+    servicios: 'datos/guia_servicios.xlsx',
+    videos: 'nexus/videos.json'
+  };
+  var VIDEOS_EN_PORTADA = 6;
+  var TARJETAS_POR_TANDA = 24;
+
+  /* ---------------- utilidades ---------------- */
+  var $ = function (id) { return document.getElementById(id); };
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+  function txt(v) { return v == null ? '' : String(v).trim(); }
+  function norm(s) { return txt(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+  var NF = new Intl.NumberFormat('es-AR', { maximumFractionDigits: 1 });
+  function fmt(v) { return typeof v === 'number' ? NF.format(v) : txt(v); }
+  function isNum(v) { return typeof v === 'number' && isFinite(v); }
+  var ICON = {
+    mail: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
+    tel: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>',
+    web: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>',
+    pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>',
+    user: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>',
+    search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>'
+  };
+
+  function leerExcel(url) {
+    return fetch(url, { cache: 'no-cache' }).then(function (r) {
+      if (!r.ok) throw new Error('No se encontró ' + url);
+      return r.arrayBuffer();
+    }).then(function (buf) {
+      if (!window.XLSX) throw new Error('No cargó el lector de Excel');
+      var wb = XLSX.read(buf, { type: 'array' });
+      var out = {};
+      wb.SheetNames.forEach(function (n) {
+        out[n] = XLSX.utils.sheet_to_json(wb.Sheets[n], { defval: '', raw: true });
+      });
+      return out;
+    });
+  }
+  function hoja(book, nombre) {
+    var rows = book[nombre];
+    if (!rows) throw new Error('Falta la hoja "' + nombre + '"');
+    // descarta filas completamente vacías
+    return rows.filter(function (r) { return Object.keys(r).some(function (k) { return txt(r[k]) !== ''; }); });
+  }
+  function errorBox(que, archivo, e) {
+    console.error(e);
+    return '<div class="state"><b>No pudimos cargar ' + esc(que) + '.</b>Probá recargar la página. Si el problema sigue, revisá el archivo <code>' + esc(archivo) + '</code>' +
+      (e && e.message ? ' (' + esc(e.message) + ')' : '') + '.</div>';
+  }
+
+  /* ---------------- el programa ---------------- */
+  $('inv-eyebrow').textContent = PROGRAMA.eyebrow;
+  $('inv-h1').innerHTML = PROGRAMA.titulo;
+  $('inv-lead').textContent = PROGRAMA.descripcion;
+  $('inv-goals').innerHTML = PROGRAMA.objetivos.map(function (o, i) {
+    return '<div class="goal"><span class="n">0' + (i + 1) + '</span><h3>' + esc(o.t) + '</h3><p>' + esc(o.d) + '</p></div>';
+  }).join('');
+  $('nx-body').textContent = PROGRAMA.nexus;
+  $('nx-canal').href = PROGRAMA.canal;
+  $('inv-mail').href = 'mailto:' + PROGRAMA.email + '?subject=' + encodeURIComponent(PROGRAMA.asuntoEmail);
+  $('inv-linkedin').href = PROGRAMA.linkedin;
+  $('gi-xlsx').href = ARCHIVOS.inversor;
+  $('gs-xlsx').href = ARCHIVOS.servicios;
+
+  /* Navegación: marca la sección visible */
+  (function () {
+    var links = [].slice.call(document.querySelectorAll('#inv .nav a'));
+    if (!('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        links.forEach(function (a) { a.setAttribute('aria-current', a.dataset.nav === e.target.id ? 'true' : 'false'); });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    ['programa', 'guia-inversor', 'guia-servicios', 'invest-nexus'].forEach(function (id) { io.observe($(id)); });
+  })();
+
+  /* ================= GUÍA DEL INVERSOR ================= */
+  function valorIndicador(r) {
+    var v = r.Valor, u = txt(r.Unidad);
+    if (isNum(v) && u.charAt(0) === '%') {
+      var p = Math.abs(v) <= 1 ? v * 100 : v;
+      return { n: NF.format(Math.round(p * 10) / 10) + '%', u: u.replace(/^%\s*/, '') };
+    }
+    return { n: fmt(v), u: u };
+  }
+
+  function initInversor(book) {
+    var cap = hoja(book, 'Capitulos'), fuentes = {}, ind = hoja(book, 'Indicadores');
+    (book.Fuentes || []).forEach(function (f) { if (txt(f.Nro)) fuentes[txt(f.Nro)] = txt(f.Fuente); });
+    var sect = book.Sectores ? hoja(book, 'Sectores') : [];
+    var proy = book.Proyectos ? hoja(book, 'Proyectos') : [];
+    var incent = book.Incentivos ? hoja(book, 'Incentivos') : [];
+    var recon = book.Reconocimientos ? hoja(book, 'Reconocimientos') : [];
+
+    // Cifras del encabezado
+    var dest = ind.filter(function (r) { return /^s[ií]/i.test(txt(r.Destacado)); });
+    if (!dest.length) dest = ind.slice(0, 4);
+    $('inv-hero-figs').innerHTML = dest.slice(0, 4).map(function (r) {
+      var v = valorIndicador(r);
+      return '<div class="hero-fig"><strong>' + esc(v.n) + '</strong>' + (v.u ? '<em>' + esc(v.u) + '</em>' : '') + '<span>' + esc(r.Indicador) + '</span></div>';
+    }).join('');
+
+    // Capítulos agrupados
+    var chapters = [], byNro = {};
+    cap.forEach(function (r) {
+      var k = txt(r.Nro_Capitulo) || txt(r.Capitulo);
+      if (!byNro[k]) { byNro[k] = { nro: k, seccion: txt(r.Seccion), titulo: txt(r.Capitulo), rows: [] }; chapters.push(byNro[k]); }
+      byNro[k].rows.push(r);
+    });
+
+    var TABS = [
+      { id: 'capitulos', t: 'Capítulos', n: chapters.length },
+      { id: 'indicadores', t: 'Indicadores', n: ind.length },
+      { id: 'sectores', t: 'Sectores estratégicos', n: sect.length },
+      { id: 'proyectos', t: 'Proyectos de inversión', n: proy.length },
+      { id: 'incentivos', t: 'Incentivos', n: incent.length },
+      { id: 'reconocimientos', t: 'Reconocimientos', n: recon.length }
+    ].filter(function (t) { return t.n > 0; });
+
+    var st = { tab: TABS[0].id, ch: 0, eje: '', nivel: '' };
+    var tabsEl = $('gi-tabs'), panel = $('gi-panel');
+    tabsEl.innerHTML = TABS.map(function (t) {
+      return '<button class="tab" role="tab" id="gi-tab-' + t.id + '" aria-controls="gi-panel" data-tab="' + t.id + '">' + esc(t.t) + '<span class="c">' + t.n + '</span></button>';
+    }).join('');
+    tabsEl.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-tab]'); if (!b) return;
+      st.tab = b.dataset.tab; render();
+    });
+    tabsEl.addEventListener('keydown', function (e) {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      var i = TABS.findIndex(function (t) { return t.id === st.tab; });
+      i = (i + (e.key === 'ArrowRight' ? 1 : -1) + TABS.length) % TABS.length;
+      st.tab = TABS[i].id; render(); $('gi-tab-' + st.tab).focus();
+    });
+
+    function conNotas(s, usadas) {
+      return esc(s).replace(/\[(\d+)\]/g, function (m, n) {
+        if (!fuentes[n]) return m;
+        if (usadas.indexOf(n) < 0) usadas.push(n);
+        return '<sup><a href="#gi-fn-' + n + '" title="' + esc(fuentes[n]) + '">' + n + '</a></sup>';
+      });
+    }
+
+    function renderCapitulo() {
+      var c = chapters[st.ch], usadas = [], html = '', datos = [];
+      function flush() {
+        if (!datos.length) return;
+        html += '<div class="datos">' + datos.map(function (d) {
+          return '<div class="dato"><strong>' + conNotas(fmt(d.Valor), usadas) + '</strong><span>' + conNotas(d.Texto, usadas) + '</span></div>';
+        }).join('') + '</div>';
+        datos = [];
+      }
+      c.rows.forEach(function (r) {
+        var tipo = norm(r.Tipo), t = txt(r.Texto);
+        if (tipo === 'dato') { datos.push(r); return; }
+        flush();
+        if (!t) return;
+        if (tipo.indexOf('subt') === 0) html += '<h4>' + conNotas(t, usadas) + '</h4>';
+        else if (tipo === 'destacado') html += '<div class="callout">' + conNotas(t, usadas) + '</div>';
+        else html += '<p>' + conNotas(t, usadas) + '</p>';
+      });
+      flush();
+      var fuentesHtml = usadas.length ? '<details class="ch-sources"><summary>Fuentes de este capítulo (' + usadas.length + ')</summary><ol>' +
+        usadas.map(function (n) { return '<li id="gi-fn-' + n + '"><b>' + n + '</b><span>' + esc(fuentes[n]).replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>') + '</span></li>'; }).join('') +
+        '</ol></details>' : '';
+      var prev = chapters[st.ch - 1], next = chapters[st.ch + 1];
+      var nav = '<div class="ch-nav">' +
+        (prev ? '<button class="btn btn-ghost btn-sm" data-go="' + (st.ch - 1) + '">← ' + esc(prev.titulo) + '</button>' : '<span></span>') +
+        (next ? '<button class="btn btn-primary btn-sm" data-go="' + (st.ch + 1) + '">' + esc(next.titulo) + ' →</button>' : '') + '</div>';
+      return '<article class="chapter" aria-labelledby="gi-ch-title"><div class="kicker">' + esc(c.seccion) + ' · Capítulo ' + (st.ch + 1) + ' de ' + chapters.length + '</div>' +
+        '<h3 class="ch-title" id="gi-ch-title" tabindex="-1">' + esc(c.titulo) + '</h3>' + html + fuentesHtml + nav + '</article>';
+    }
+
+    function renderTOC() {
+      var html = '', last = null;
+      chapters.forEach(function (c, i) {
+        if (c.seccion !== last) { html += '<h4>' + esc(c.seccion) + '</h4>'; last = c.seccion; }
+        html += '<button data-go="' + i + '" aria-current="' + (i === st.ch) + '"><span class="n">' + (i + 1) + '</span><span>' + esc(c.titulo) + '</span></button>';
+      });
+      var sel = '<label class="sr" for="gi-toc-sel">Elegir capítulo</label><select class="toc-select" id="gi-toc-sel">' + chapters.map(function (c, i) {
+        return '<option value="' + i + '"' + (i === st.ch ? ' selected' : '') + '>' + (i + 1) + '. ' + esc(c.titulo) + '</option>';
+      }).join('') + '</select>';
+      return '<div class="reader"><nav class="toc" aria-label="Capítulos">' + html + '</nav><div>' + sel + renderCapitulo() + '</div></div>';
+    }
+
+    function renderIndicadores() {
+      var ejes = []; ind.forEach(function (r) { var e = txt(r.Eje); if (e && ejes.indexOf(e) < 0) ejes.push(e); });
+      var lista = ind.filter(function (r) { return !st.eje || txt(r.Eje) === st.eje; });
+      return '<div class="chips" role="group" aria-label="Filtrar por eje">' +
+        '<button class="chip" data-eje="" aria-pressed="' + (!st.eje) + '">Todos<span class="c">' + ind.length + '</span></button>' +
+        ejes.map(function (e) {
+          var n = ind.filter(function (r) { return txt(r.Eje) === e; }).length;
+          return '<button class="chip" data-eje="' + esc(e) + '" aria-pressed="' + (st.eje === e) + '">' + esc(e) + '<span class="c">' + n + '</span></button>';
+        }).join('') + '</div><div class="kpis">' + lista.map(function (r) {
+          var v = valorIndicador(r);
+          return '<div class="kpi"><span class="eje">' + esc(r.Eje) + '</span><strong>' + esc(v.n) + (v.u ? '<small>' + esc(v.u) + '</small>' : '') + '</strong><h4>' + esc(r.Indicador) + '</h4>' + (txt(r.Detalle) ? '<p>' + esc(r.Detalle) + '</p>' : '') + '</div>';
+        }).join('') + '</div>';
+    }
+
+    function renderSectores() {
+      function sum(k) { return sect.reduce(function (a, r) { return a + (isNum(r[k]) ? r[k] : 0); }, 0); }
+      return '<div class="totals"><div><strong>' + NF.format(sum('Empresas_Activas')) + '</strong><span>empresas activas en los sectores estratégicos</span></div>' +
+        '<div><strong>' + NF.format(sum('Empleo')) + '</strong><span>puestos de trabajo</span></div>' +
+        '<div><strong>' + NF.format(sum('Egresados_2023')) + '</strong><span>egresados en carreras afines (2023)</span></div></div>' +
+        '<div class="sectors">' + sect.map(function (r) {
+          return '<div class="sector"><h4>' + esc(r.Sector) + '</h4><div class="nums">' +
+            '<div><b>' + esc(fmt(r.Empresas_Activas)) + '</b><span>Empresas</span></div>' +
+            '<div><b>' + esc(fmt(r.Empleo)) + '</b><span>Empleo</span></div>' +
+            '<div><b>' + esc(fmt(r.Egresados_2023)) + '</b><span>Egresados 2023</span></div></div>' +
+            (txt(r.Aporte_PBR_Exportaciones) ? '<p><b style="color:var(--text)">' + esc(r.Aporte_PBR_Exportaciones) + '</b></p>' : '') +
+            (txt(r.Indicadores_Clave) ? '<p>' + esc(r.Indicadores_Clave) + '</p>' : '') +
+            (txt(r.Cluster_Asociado) ? '<span class="cl">' + esc(r.Cluster_Asociado) + '</span>' : '') + '</div>';
+        }).join('') + '</div>';
+    }
+
+    function estadoClase(e) {
+      e = norm(e);
+      if (/operativ|inaugur/.test(e)) return 'go';
+      if (/ejecuci|desarrollo|etapa|consolid|expansi/.test(e)) return 'wip';
+      return '';
+    }
+    function renderProyectos() {
+      return '<div class="projects">' + proy.map(function (r) {
+        var dl = [['Sector', r.Sector], ['Ubicación', r.Ubicacion], ['Escala', r.Escala]].filter(function (x) { return txt(x[1]); })
+          .map(function (x) { return '<dt>' + x[0] + '</dt><dd>' + esc(x[1]) + '</dd>'; }).join('');
+        return '<div class="project"><div class="top"><span class="monto">' + esc(r.Monto) + '</span>' + (txt(r.Estado) ? '<span class="badge ' + estadoClase(r.Estado) + '">' + esc(r.Estado) + '</span>' : '') + '</div>' +
+          '<h4>' + esc(r.Proyecto) + '</h4><dl>' + dl + '</dl>' + (txt(r.Descripcion) ? '<p>' + esc(r.Descripcion) + '</p>' : '') + '</div>';
+      }).join('') + '</div>';
+    }
+
+    function renderIncentivos() {
+      var niveles = []; incent.forEach(function (r) { var n = txt(r.Nivel); if (n && niveles.indexOf(n) < 0) niveles.push(n); });
+      var lista = incent.filter(function (r) { return !st.nivel || txt(r.Nivel) === st.nivel; });
+      return '<div class="chips" role="group" aria-label="Filtrar por nivel">' +
+        '<button class="chip" data-nivel="" aria-pressed="' + (!st.nivel) + '">Todos<span class="c">' + incent.length + '</span></button>' +
+        niveles.map(function (n) {
+          var c = incent.filter(function (r) { return txt(r.Nivel) === n; }).length;
+          return '<button class="chip" data-nivel="' + esc(n) + '" aria-pressed="' + (st.nivel === n) + '">' + esc(n) + '<span class="c">' + c + '</span></button>';
+        }).join('') + '</div><div class="acc">' + lista.map(function (r) {
+          return '<details><summary><span class="lvl">' + esc(r.Nivel) + '</span><h4>' + esc(r.Regimen) + '<small>' + esc(r.Norma) + '</small></h4><span class="pm" aria-hidden="true"></span></summary>' +
+            '<div class="inner"><div><b>Para quién</b><p>' + esc(r.Beneficiarios) + '</p></div><div><b>Beneficios</b><p>' + esc(r.Beneficios) + '</p></div><div><b>Plazo</b><p>' + esc(r.Plazo) + '</p></div></div></details>';
+        }).join('') + '</div>';
+    }
+
+    function renderReconocimientos() {
+      return '<ol class="timeline">' + recon.map(function (r) {
+        return '<li><span class="y">' + esc(r.Anio) + '</span><div><h4>' + esc(r.Reconocimiento) + '</h4><div class="who">' + esc(r.Otorgante) + (txt(r.Ambito) ? ' · ' + esc(r.Ambito) : '') + '</div>' +
+          (txt(r.Detalle) ? '<p>' + esc(r.Detalle) + '</p>' : '') + (txt(r.Posicion) ? '<span class="badge wip pos">' + esc(r.Posicion) + '</span>' : '') + '</div></li>';
+      }).join('') + '</ol>';
+    }
+
+    var R = { capitulos: renderTOC, indicadores: renderIndicadores, sectores: renderSectores, proyectos: renderProyectos, incentivos: renderIncentivos, reconocimientos: renderReconocimientos };
+    function render() {
+      [].forEach.call(tabsEl.children, function (b) { b.setAttribute('aria-selected', b.dataset.tab === st.tab); b.tabIndex = b.dataset.tab === st.tab ? 0 : -1; });
+      panel.setAttribute('aria-labelledby', 'gi-tab-' + st.tab);
+      panel.innerHTML = R[st.tab]() + '<p class="src-note">Fuente: Guía del Inversor 2026, Dirección de Planificación y Estudios Estratégicos · Córdoba Acelera / Invest Córdoba Capital.</p>';
+    }
+    panel.addEventListener('click', function (e) {
+      var g = e.target.closest('[data-go]');
+      if (g) {
+        st.ch = +g.dataset.go; render();
+        if (g.closest('.ch-nav')) { $('guia-inversor').scrollIntoView({ behavior: 'smooth' }); }
+        var h = $('gi-ch-title'); if (h) h.focus({ preventScroll: true });
+        return;
+      }
+      var ej = e.target.closest('[data-eje]'); if (ej) { st.eje = ej.dataset.eje; render(); return; }
+      var nv = e.target.closest('[data-nivel]'); if (nv) { st.nivel = nv.dataset.nivel; render(); return; }
+      var fn = e.target.closest('sup a');
+      if (fn) { var d = panel.querySelector('.ch-sources'); if (d) d.open = true; }
+    });
+    panel.addEventListener('change', function (e) {
+      if (e.target.id === 'gi-toc-sel') { st.ch = +e.target.value; render(); }
+    });
+    render();
+  }
+
+  /* ================= GUÍA DE SERVICIOS ================= */
+  function partes(s) { return txt(s).split(/\s+\/\s+|\s*;\s*/).map(function (x) { return x.trim(); }).filter(Boolean); }
+  function telLink(p) {
+    var wa = /whats/i.test(p);
+    var m = p.match(/\+?[\d][\d\s().-]{6,}\d/);
+    if (!m) return '<span>' + esc(p) + '</span>';
+    var d = m[0].replace(/[^\d+]/g, '');
+    if (d.replace(/\D/g, '').length < 7) return '<span>' + esc(p) + '</span>';
+    var href = wa ? 'https://wa.me/' + d.replace(/\D/g, '') : 'tel:' + d;
+    var resto = p.replace(m[0], '').trim();
+    return '<a href="' + href + '"' + (wa ? ' target="_blank" rel="noopener"' : '') + '>' + esc(m[0].trim()) + '</a>' + (resto ? ' <span class="note">' + esc(resto) + '</span>' : '');
+  }
+  function webHref(r) {
+    var u = txt(r.Web_URL);
+    if (u) return /^https?:\/\//i.test(u) ? u : 'https://' + u;
+    var w = partes(r.Web)[0] || '';
+    if (/^(www\.|[a-z0-9-]+\.[a-z]{2,})/i.test(w) && w.indexOf('@') < 0 && w.indexOf(' ') < 0) return 'https://' + w;
+    return '';
+  }
+
+  function initServicios(book) {
+    var rows = hoja(book, 'Directorio_Servicios').filter(function (r) { return txt(r.Entidad); });
+    var cats = [], catMap = {};
+    rows.forEach(function (r, i) {
+      r._i = i;
+      var key = txt(r.Nro_Categoria) || txt(r.Categoria);
+      if (!catMap[key]) { catMap[key] = { key: key, nro: parseFloat(r.Nro_Categoria) || 999, nombre: txt(r.Categoria), n: 0, subs: [] }; cats.push(catMap[key]); }
+      var c = catMap[key]; c.n++;
+      var sub = txt(r.Subcategoria);
+      if (sub && !/^general$/i.test(sub) && c.subs.indexOf(sub) < 0) c.subs.push(sub);
+      r._cat = key;
+      r._hay = norm([r.Entidad, r.Rubro, r.Categoria, r.Subcategoria, r.Descripcion, r.Email, r.Telefono_WhatsApp, r.Referente_Notas, r.Direccion, r.Web].join(' '));
+    });
+    cats.sort(function (a, b) { return a.nro - b.nro; });
+
+    var st = { q: '', cat: '', sub: '', shown: TARJETAS_POR_TANDA };
+    var root = $('gs-root');
+    root.innerHTML =
+      '<div class="svc-tools"><div class="search">' + ICON.search +
+      '<label class="sr" for="gs-q">Buscar en la Guía de Servicios</label><input id="gs-q" type="search" autocomplete="off" placeholder="Buscá por empresa, servicio o palabra clave (ej. aduana, BIM, fintech, parque industrial)">' +
+      '<button class="x" id="gs-x" type="button" aria-label="Borrar búsqueda">×</button></div></div>' +
+      '<div class="svc-layout"><nav class="cat-list" id="gs-cats" aria-label="Categorías"></nav><div>' +
+      '<label class="sr" for="gs-cat-sel">Categoría</label><select class="cat-select" id="gs-cat-sel"></select>' +
+      '<div class="chips subchips" id="gs-subs" role="group" aria-label="Filtrar por subcategoría"></div>' +
+      '<div class="svc-meta"><p class="count" id="gs-count" aria-live="polite"></p><div><button class="linkbtn" id="gs-reset" type="button" hidden>Limpiar filtros</button> <button class="linkbtn" id="gs-csv" type="button">Descargar resultados (CSV)</button></div></div>' +
+      '<div class="cards" id="gs-cards"></div><div class="load-more" id="gs-more"></div></div></div>';
+
+    var input = $('gs-q'), x = $('gs-x');
+    var t;
+    input.addEventListener('input', function () {
+      clearTimeout(t);
+      t = setTimeout(function () { st.q = input.value; st.shown = TARJETAS_POR_TANDA; draw(); }, 120);
+      x.classList.toggle('on', !!input.value);
+    });
+    x.addEventListener('click', function () { input.value = ''; st.q = ''; x.classList.remove('on'); draw(); input.focus(); });
+    $('gs-reset').addEventListener('click', function () { input.value = ''; x.classList.remove('on'); st = { q: '', cat: '', sub: '', shown: TARJETAS_POR_TANDA }; draw(); });
+    $('gs-cats').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-cat]'); if (!b) return;
+      st.cat = b.dataset.cat === st.cat ? '' : b.dataset.cat; st.sub = ''; st.shown = TARJETAS_POR_TANDA; draw();
+    });
+    $('gs-cat-sel').addEventListener('change', function (e) { st.cat = e.target.value; st.sub = ''; st.shown = TARJETAS_POR_TANDA; draw(); });
+    $('gs-subs').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-sub]'); if (!b) return;
+      st.sub = b.dataset.sub; st.shown = TARJETAS_POR_TANDA; draw();
+    });
+    $('gs-cards').addEventListener('click', function (e) {
+      var b = e.target.closest('.more'); if (!b) return;
+      var d = b.previousElementSibling; var open = d.classList.toggle('open');
+      b.textContent = open ? 'Ver menos' : 'Ver más'; b.setAttribute('aria-expanded', open);
+    });
+    $('gs-more').addEventListener('click', function (e) {
+      if (!e.target.closest('button')) return;
+      st.shown += TARJETAS_POR_TANDA; draw(true);
+    });
+    $('gs-csv').addEventListener('click', function () { descargarCSV(filtrar()); });
+
+    function filtrar() {
+      var qs = norm(st.q).split(/\s+/).filter(Boolean);
+      return rows.filter(function (r) {
+        if (st.cat && r._cat !== st.cat) return false;
+        if (st.sub && txt(r.Subcategoria) !== st.sub) return false;
+        for (var i = 0; i < qs.length; i++) if (r._hay.indexOf(qs[i]) < 0) return false;
+        return true;
+      });
+    }
+    function resaltar(s) {
+      var h = esc(s), qs = norm(st.q).split(/\s+/).filter(function (w) { return w.length > 1; });
+      if (!qs.length) return h;
+      // resalta sin importar tildes: recorre el texto normalizado en paralelo
+      var plain = txt(s), n = norm(plain), marks = [];
+      qs.forEach(function (w) { var i = n.indexOf(w); while (i > -1) { marks.push([i, i + w.length]); i = n.indexOf(w, i + w.length); } });
+      if (!marks.length) return h;
+      marks.sort(function (a, b) { return a[0] - b[0]; });
+      var out = '', pos = 0;
+      marks.forEach(function (m) { if (m[0] < pos) return; out += esc(plain.slice(pos, m[0])) + '<mark>' + esc(plain.slice(m[0], m[1])) + '</mark>'; pos = m[1]; });
+      return out + esc(plain.slice(pos));
+    }
+    function card(r) {
+      var c = catMap[r._cat], rows2 = [];
+      partes(r.Email).forEach(function (m) {
+        var mm = m.match(/[^\s()<>]+@[^\s()<>]+\.[a-z]{2,}/i);
+        rows2.push('<div class="row">' + ICON.mail + '<div>' + (mm ? '<a href="mailto:' + esc(mm[0]) + '">' + esc(mm[0]) + '</a>' + (m.replace(mm[0], '').trim() ? ' <span class="note">' + esc(m.replace(mm[0], '').trim()) + '</span>' : '') : esc(m)) + '</div></div>');
+      });
+      partes(r.Telefono_WhatsApp).forEach(function (p) { rows2.push('<div class="row">' + ICON.tel + '<div>' + telLink(p) + '</div></div>'); });
+      if (txt(r.Referente_Notas)) rows2.push('<div class="row">' + ICON.user + '<div><span class="note">' + esc(r.Referente_Notas) + '</span></div></div>');
+      if (txt(r.Direccion)) rows2.push('<div class="row">' + ICON.pin + '<div>' + esc(r.Direccion) + '</div></div>');
+      var href = webHref(r);
+      if (txt(r.Web) || href) rows2.push('<div class="row">' + ICON.web + '<div>' + (href ? '<a href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(txt(r.Web) || href.replace(/^https?:\/\//, '')) + '</a>' : esc(r.Web)) + '</div></div>');
+      var sub = txt(r.Subcategoria);
+      return '<article class="card">' + (txt(r.Rubro) ? '<span class="rubro">' + resaltar(r.Rubro) + '</span>' : '') +
+        '<h4>' + resaltar(r.Entidad) + '</h4><div class="cat">' + esc(c.nombre) + (sub && !/^general$/i.test(sub) ? ' · ' + esc(sub) : '') + '</div>' +
+        (txt(r.Descripcion) ? '<p class="desc">' + resaltar(r.Descripcion) + '</p><button class="more" type="button" aria-expanded="false" hidden>Ver más</button>' : '') +
+        (rows2.length ? '<div class="contact">' + rows2.join('') + '</div>' : '') + '</article>';
+    }
+    function draw(append) {
+      var list = filtrar();
+      // conteos por categoría según la búsqueda
+      var qOnly = rows.filter(function (r) { var qs = norm(st.q).split(/\s+/).filter(Boolean); for (var i = 0; i < qs.length; i++) if (r._hay.indexOf(qs[i]) < 0) return false; return true; });
+      var cnt = {}; qOnly.forEach(function (r) { cnt[r._cat] = (cnt[r._cat] || 0) + 1; });
+      $('gs-cats').innerHTML = '<button type="button" data-cat="" aria-pressed="' + (!st.cat) + '"><span>Todas las categorías</span><span class="c">' + qOnly.length + '</span></button>' +
+        cats.map(function (c) {
+          var n = cnt[c.key] || 0;
+          return '<button type="button" class="' + (n ? '' : 'zero') + '" data-cat="' + esc(c.key) + '" aria-pressed="' + (st.cat === c.key) + '"><span>' + esc(c.nombre) + '</span><span class="c">' + n + '</span></button>';
+        }).join('');
+      $('gs-cat-sel').innerHTML = '<option value="">Todas las categorías (' + qOnly.length + ')</option>' + cats.map(function (c) {
+        return '<option value="' + esc(c.key) + '"' + (st.cat === c.key ? ' selected' : '') + '>' + esc(c.nombre) + ' (' + (cnt[c.key] || 0) + ')</option>';
+      }).join('');
+      var cc = st.cat && catMap[st.cat];
+      $('gs-subs').innerHTML = cc && cc.subs.length > 1 ? '<button class="chip" data-sub="" aria-pressed="' + (!st.sub) + '">Todo ' + esc(cc.nombre.split(',')[0]) + '</button>' +
+        cc.subs.map(function (s) { return '<button class="chip" data-sub="' + esc(s) + '" aria-pressed="' + (st.sub === s) + '">' + esc(s) + '</button>'; }).join('') : '';
+      $('gs-subs').hidden = !(cc && cc.subs.length > 1);
+      $('gs-count').innerHTML = list.length + ' ' + (list.length === 1 ? 'entidad' : 'entidades') + ' <span>de ' + rows.length + ' en la guía</span>';
+      $('gs-reset').hidden = !(st.q || st.cat);
+      var cards = $('gs-cards');
+      if (!list.length) {
+        cards.innerHTML = '<div class="state" style="grid-column:1/-1"><b>No encontramos entidades con esa búsqueda.</b>Probá con otra palabra o limpiá los filtros.</div>';
+        $('gs-more').innerHTML = ''; return;
+      }
+      var from = append ? cards.children.length : 0;
+      var slice = list.slice(from, st.shown);
+      if (append) cards.insertAdjacentHTML('beforeend', slice.map(card).join(''));
+      else cards.innerHTML = slice.map(card).join('');
+      [].forEach.call(cards.querySelectorAll('.desc'), function (d) {
+        var b = d.nextElementSibling; if (b && b.classList.contains('more') && !d.classList.contains('open')) b.hidden = d.scrollHeight <= d.clientHeight + 2;
+      });
+      var rest = list.length - Math.min(st.shown, list.length);
+      $('gs-more').innerHTML = rest > 0 ? '<button class="btn btn-ghost" type="button">Mostrar ' + Math.min(rest, TARJETAS_POR_TANDA) + ' más (quedan ' + rest + ')</button>' : '';
+    }
+    function descargarCSV(list) {
+      var cols = ['Categoria', 'Subcategoria', 'Entidad', 'Rubro', 'Descripcion', 'Email', 'Telefono_WhatsApp', 'Referente_Notas', 'Direccion', 'Web'];
+      var q = function (v) { return '"' + txt(v).replace(/"/g, '""').replace(/\r?\n/g, ' ') + '"'; };
+      var csv = '﻿' + [cols.map(q).join(';')].concat(list.map(function (r) { return cols.map(function (c) { return q(r[c]); }).join(';'); })).join('\r\n');
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+      a.download = 'guia_servicios_inversor_cordoba.csv';
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+    }
+    draw();
+  }
+
+  /* ================= INVEST NEXUS ================= */
+  function initNexus(data) {
+    var root = $('nx-root');
+    var canal = (data && data.canal) || PROGRAMA.canal;
+    var vids = (data && data.videos) || [];
+    var foot = '<div class="nexus-foot"><p>Nuevas entrevistas cada 15 días en el canal de Invest Córdoba.</p><a class="btn btn-primary" href="' + esc(canal) + '" target="_blank" rel="noopener">Ver todas las entrevistas en YouTube</a></div>';
+    if (!vids.length) {
+      root.innerHTML = '<div class="nexus-empty"><p>Todas las entrevistas del ciclo están disponibles en el canal de YouTube de Invest Córdoba.</p><a class="btn btn-primary" href="' + esc(canal) + '" target="_blank" rel="noopener">Ver las entrevistas</a></div>';
+      return;
+    }
+    var df = new Intl.DateTimeFormat('es-AR', { day: 'numeric', month: 'long', year: 'numeric' });
+    root.innerHTML = '<div class="vids">' + vids.slice(0, VIDEOS_EN_PORTADA).map(function (v, i) {
+      var f = v.fecha ? df.format(new Date(v.fecha + 'T12:00:00')) : '';
+      return '<div class="vid' + (i === 0 ? ' big' : '') + '"><button class="frame" type="button" data-yt="' + esc(v.id) + '" aria-label="Reproducir: ' + esc(v.titulo) + '">' +
+        '<img src="https://i.ytimg.com/vi/' + encodeURIComponent(v.id) + '/' + (i === 0 ? 'maxresdefault' : 'hqdefault') + '.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src=\'https://i.ytimg.com/vi/' + encodeURIComponent(v.id) + '/hqdefault.jpg\'">' +
+        '<span class="play" aria-hidden="true"></span></button><h4>' + esc(v.titulo) + '</h4>' + (f ? '<span class="d">' + esc(f) + '</span>' : '') + '</div>';
+    }).join('') + '</div>' + foot;
+    root.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-yt]'); if (!b) return;
+      var wrap = document.createElement('div'); wrap.className = 'frame';
+      wrap.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(b.dataset.yt) + '?autoplay=1&rel=0" title="' + esc(b.getAttribute('aria-label')) + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+      b.replaceWith(wrap);
+    });
+  }
+
+  /* ---------------- carga ---------------- */
+  leerExcel(ARCHIVOS.inversor).then(initInversor).catch(function (e) {
+    $('gi-panel').innerHTML = errorBox('la Guía del Inversor', ARCHIVOS.inversor, e);
+    $('inv-hero-figs').parentNode.style.display = 'none';
+  });
+  leerExcel(ARCHIVOS.servicios).then(initServicios).catch(function (e) {
+    $('gs-root').innerHTML = errorBox('la Guía de Servicios', ARCHIVOS.servicios, e);
+  });
+  fetch(ARCHIVOS.videos, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; })
+    .then(initNexus).catch(function () { initNexus(null); });
+})();
+</script>
+</body>
+</html>
