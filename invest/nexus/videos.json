@@ -1,5 +1,60 @@
 {
-  "actualizado": "",
+  "actualizado": "2026-12-03T17:54:54Z",
   "canal": "https://www.youtube.com/@InvestCordoba",
-  "videos": []
+  "videos": [
+    {
+      "id": "uk5QM1Jwdxc",
+      "titulo": "#InvestNexus con María Belén Mendé - Educación, talento y entrepreneurship",
+      "fecha": "2026-09-25",
+      "descripcion": "María Belén Mendé, Fundadora, vicepresidenta y CEO del Grupo Educativo R' Evolution y Vicepresidenta de FUES 21, participó de un nuevo capítulo de Invest Nexus y conversó sobre el futuro de la educación, el talento y el "
+    },
+    {
+      "id": "wVfHzBIu03M",
+      "titulo": "Marca Córdoba Inmueble: la alianza que busca posicionar a Córdoba como destino de inversión",
+      "fecha": "2026-09-04",
+      "descripcion": "Cuatro cámaras empresariales cordobesas se unen bajo \"Marca Córdoba Inmueble\" con un objetivo común: convertir a Córdoba en un destino atractivo para invertir en inmuebles. En esta entrevista, sus referentes cuentan cómo"
+    },
+    {
+      "id": "PNel6CW99gI",
+      "titulo": "#InvestNexus - Milagros Isaía Brasca- La cultura B y el futuro de la industria automotriz en Córdoba",
+      "fecha": "2026-08-04",
+      "descripcion": "En este nuevo episodio de Invest Nexus, conversamos con Milagros Isaía Brasca, Directora General de Proma Group Argentina, autopartista de origen italiano especializada en componentes estructurales para terminales como S"
+    },
+    {
+      "id": "YZT39Kptw7M",
+      "titulo": "#InvestNexus con Luciana Periales-\"En un mundo tecnológico, el contacto humano es importante\"",
+      "fecha": "2026-06-25",
+      "descripcion": "La CEO de Neverland afirma que en los parques de entretenimiento, la gente continúa eligiendo los juegos en los que pueda interactuar con otras personas, pese al avance tecnológico tan vertiginoso. En ese sentido, coment"
+    },
+    {
+      "id": "A94CzW044rE",
+      "titulo": "#InvestNexus con José Ignacio Revigliono - El Hospital Privado: medicina, docencia e investigación",
+      "fecha": "2026-06-11",
+      "descripcion": "En este nuevo episodio de Invest Nexus, José Ignacio Revigliono, Director Ejecutivo del Hospital Privado Universitario de Córdoba, reveló los pilares que sostienen la institución en plena expansión."
+    },
+    {
+      "id": "M4v2MntDVqo",
+      "titulo": "#InvestNexus con Mery Lunge - La clave del desarrollo empresarial: el talento humano",
+      "fecha": "2026-05-27",
+      "descripcion": "En este nuevo episodio de Invest Nexus, conversamos con Mery Lunge, Presidente de Moconá Maderas y de la Fundación Universitaria de Oficios (FUO) y miembro del board de Córdoba Acelera."
+    },
+    {
+      "id": "NblDiyTK_Es",
+      "titulo": "Más allá de la IA: cultura, talento y decisiones en la competitividad del nuevo mundo",
+      "fecha": "2026-04-24",
+      "descripcion": "En este episodio de Invest Nexus, conversamos con Juan Carlos Santiago, CEO de Santex y miembro del board de Córdoba Acelera, sobre cómo competir en un mundo atravesado por la inteligencia artificial."
+    },
+    {
+      "id": "NBpD1z6jtyo",
+      "titulo": "El modelo Talleres: gestión profesional e impacto económico en Córdoba",
+      "fecha": "2026-02-27",
+      "descripcion": "En este episodio de Invest Nexus, conversamos con Miguel Cavatorta, vicepresidente primero del Club Atlético Talleres, sobre el fútbol como industria y su impacto económico, social y cultural en Córdoba."
+    },
+    {
+      "id": "ukNV66SEKjE",
+      "titulo": "Wanna Colive: qué es un coliving y por qué llegó a Córdoba - #InvestNexus con Juan Puppo",
+      "fecha": "2026-02-02",
+      "descripcion": "En este episodio de Invest Nexus, conversamos con Juan Puppo, fundador y CEO de Wanna Colive, sobre el crecimiento del modelo coliving y por qué Córdoba se consolidó como una ciudad clave para atraer estudiantes, jóvenes"
+    }
+  ]
 }
