@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T07:30-03:00",
+ "actualizado": "2026-12-04T23:45-03:00",
  "eventos": [
   {
    "fecha": "2026-12-05",
@@ -17,6 +17,13 @@
   },
   {
    "fecha": "2026-12-10",
+   "titulo": "Candlelight: Queen vs Abba",
+   "categoria": "",
+   "lugar": "Studio Theater",
+   "link": ""
+  },
+  {
+   "fecha": "2026-12-10",
    "titulo": "Candlelight: Coldplay & Ed Sheeran",
    "categoria": "",
    "lugar": "Studio Theater",
@@ -30,13 +37,6 @@
    "link": ""
   },
   {
-   "fecha": "2026-12-10",
-   "titulo": "Candlelight: Queen vs Abba",
-   "categoria": "",
-   "lugar": "Studio Theater",
-   "link": ""
-  },
-  {
    "fecha": "2026-12-13",
    "titulo": "CAF",
    "categoria": "",
@@ -45,17 +45,17 @@
   },
   {
    "fecha": "2026-12-19",
-   "titulo": "Trofeo de Campeones",
-   "categoria": "",
-   "lugar": "Estadio Mario Alberto Kempes (Córdoba)",
-   "link": "https://www.afa.com.ar/es/posts/la-agenda-de-la-afa"
-  },
-  {
-   "fecha": "2026-12-19",
    "titulo": "Candlelight: Clásicos de Navidad",
    "categoria": "",
    "lugar": "Centro Cultural UNC",
    "link": ""
+  },
+  {
+   "fecha": "2026-12-19",
+   "titulo": "Trofeo de Campeones",
+   "categoria": "",
+   "lugar": "Estadio Mario Alberto Kempes (Córdoba)",
+   "link": "https://www.afa.com.ar/es/posts/la-agenda-de-la-afa"
   },
   {
    "fecha": "2027-02-18",
@@ -100,6 +100,36 @@
    "lugar": ""
   },
   {
+   "fecha_cargada": "1130-01-01",
+   "titulo": "",
+   "lugar": "HOYTaller Moto Puma: Carburación y puesta a punto"
+  },
+  {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "",
+   "lugar": ""
+  },
+  {
+   "fecha_cargada": "0122-01-01",
+   "titulo": "",
+   "lugar": "HOYTejiendo arte en el Tejeda"
+  },
+  {
+   "fecha_cargada": "0206-07-04",
+   "titulo": "Adrián Abonizio - Laboratorio de canciones",
+   "lugar": "Medio Tono Club de Música"
+  },
+  {
+   "fecha_cargada": "0651-03-01",
+   "titulo": "TCB-EBB106D4",
+   "lugar": "El Tigueraje – Segunda Edición con Anita B Queen"
+  },
+  {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "",
+   "lugar": ""
+  },
+  {
    "fecha_cargada": "1969-12-31",
    "titulo": "",
    "lugar": ""
@@ -115,9 +145,14 @@
    "lugar": ""
   },
   {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "",
+   "lugar": ""
+  },
+  {
    "fecha_cargada": "0651-03-01",
-   "titulo": "TCB-EBB106D4",
-   "lugar": "El Tigueraje – Segunda Edición con Anita B Queen"
+   "titulo": "TCB-EFDF11B8",
+   "lugar": "Tropicante Infernal – Peña en Club Paraguay"
   },
   {
    "fecha_cargada": "1969-12-31",
@@ -130,29 +165,9 @@
    "lugar": ""
   },
   {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "0206-07-04",
-   "titulo": "Adrián Abonizio - Laboratorio de canciones",
-   "lugar": "Medio Tono Club de Música"
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "",
-   "lugar": ""
+   "fecha_cargada": "0299-01-01",
+   "titulo": "FCF-B0424701",
+   "lugar": "Charla informativa sobre Movilidad Estudiantil Internacional y Doble Titulación."
   },
   {
    "fecha_cargada": "1969-12-31",
@@ -170,19 +185,14 @@
    "lugar": ""
   },
   {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "",
+   "lugar": ""
+  },
+  {
    "fecha_cargada": "0206-07-23",
    "titulo": "Candlelight: Coldplay & Ed Sheeran",
    "lugar": "Studio Theater"
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "",
-   "lugar": ""
   },
   {
    "fecha_cargada": "1955-01-01",
@@ -190,24 +200,14 @@
    "lugar": "ESPACIO CULTURAL MUSEO DE LAS MUJERES"
   },
   {
-   "fecha_cargada": "0299-01-01",
-   "titulo": "FCF-B0424701",
-   "lugar": "Charla informativa sobre Movilidad Estudiantil Internacional y Doble Titulación."
-  },
-  {
-   "fecha_cargada": "1130-01-01",
+   "fecha_cargada": "1969-12-31",
    "titulo": "",
-   "lugar": "HOYTaller Moto Puma: Carburación y puesta a punto"
+   "lugar": ""
   },
   {
-   "fecha_cargada": "0122-01-01",
+   "fecha_cargada": "1969-12-31",
    "titulo": "",
-   "lugar": "HOYTejiendo arte en el Tejeda"
-  },
-  {
-   "fecha_cargada": "0651-03-01",
-   "titulo": "TCB-EFDF11B8",
-   "lugar": "Tropicante Infernal – Peña en Club Paraguay"
+   "lugar": ""
   },
   {
    "fecha_cargada": "0206-10-30",
