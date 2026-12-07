@@ -1,16 +1,9 @@
 {
- "actualizado": "2026-12-06T23:15-03:00",
+ "actualizado": "2026-12-07T19:28-03:00",
  "eventos": [
   {
-   "fecha": "2026-12-06",
-   "titulo": "Boda Lyniel",
-   "categoria": "",
-   "lugar": "Quality Arena (Córdoba)",
-   "link": "https://qualitycenter.com/shows/boda-lyniel/"
-  },
-  {
    "fecha": "2026-12-10",
-   "titulo": "Candlelight: Coldplay & Ed Sheeran",
+   "titulo": "Candlelight: Queen vs Abba",
    "categoria": "",
    "lugar": "Studio Theater",
    "link": ""
@@ -24,7 +17,7 @@
   },
   {
    "fecha": "2026-12-10",
-   "titulo": "Candlelight: Queen vs Abba",
+   "titulo": "Candlelight: Coldplay & Ed Sheeran",
    "categoria": "",
    "lugar": "Studio Theater",
    "link": ""
@@ -93,49 +86,9 @@
    "lugar": ""
   },
   {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "1955-01-01",
-   "titulo": "",
-   "lugar": "ESPACIO CULTURAL MUSEO DE LAS MUJERES"
-  },
-  {
-   "fecha_cargada": "0206-07-04",
-   "titulo": "Adrián Abonizio - Laboratorio de canciones",
-   "lugar": "Medio Tono Club de Música"
-  },
-  {
    "fecha_cargada": "0651-03-01",
    "titulo": "TCB-EBB106D4",
    "lugar": "El Tigueraje – Segunda Edición con Anita B Queen"
-  },
-  {
-   "fecha_cargada": "0651-03-01",
-   "titulo": "TCB-EFDF11B8",
-   "lugar": "Tropicante Infernal – Peña en Club Paraguay"
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "0299-01-01",
-   "titulo": "FCF-B0424701",
-   "lugar": "Charla informativa sobre Movilidad Estudiantil Internacional y Doble Titulación."
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "Gabriel Rolon \"Palabra Plena\"",
-   "lugar": ""
   },
   {
    "fecha_cargada": "1969-12-31",
@@ -144,7 +97,7 @@
   },
   {
    "fecha_cargada": "1969-12-31",
-   "titulo": "",
+   "titulo": "Gabriel Rolon \"Palabra Plena\"",
    "lugar": ""
   },
   {
@@ -153,19 +106,9 @@
    "lugar": ""
   },
   {
-   "fecha_cargada": "1969-12-31",
+   "fecha_cargada": "1130-01-01",
    "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "0206-07-23",
-   "titulo": "Candlelight: Coldplay & Ed Sheeran",
-   "lugar": "Studio Theater"
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "",
-   "lugar": ""
+   "lugar": "HOYTaller Moto Puma: Carburación y puesta a punto"
   },
   {
    "fecha_cargada": "1969-12-31",
@@ -178,9 +121,14 @@
    "lugar": "Córdoba Clásica – Concierto de apertura (Pablo Rocchietti)"
   },
   {
-   "fecha_cargada": "0122-01-01",
+   "fecha_cargada": "0206-07-04",
+   "titulo": "Adrián Abonizio - Laboratorio de canciones",
+   "lugar": "Medio Tono Club de Música"
+  },
+  {
+   "fecha_cargada": "1969-12-31",
    "titulo": "",
-   "lugar": "HOYTejiendo arte en el Tejeda"
+   "lugar": ""
   },
   {
    "fecha_cargada": "1969-12-31",
@@ -193,14 +141,59 @@
    "lugar": ""
   },
   {
+   "fecha_cargada": "1955-01-01",
+   "titulo": "",
+   "lugar": "ESPACIO CULTURAL MUSEO DE LAS MUJERES"
+  },
+  {
    "fecha_cargada": "1969-12-31",
    "titulo": "",
    "lugar": ""
   },
   {
-   "fecha_cargada": "1130-01-01",
+   "fecha_cargada": "1969-12-31",
    "titulo": "",
-   "lugar": "HOYTaller Moto Puma: Carburación y puesta a punto"
+   "lugar": ""
+  },
+  {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "",
+   "lugar": ""
+  },
+  {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "",
+   "lugar": ""
+  },
+  {
+   "fecha_cargada": "0651-03-01",
+   "titulo": "TCB-EFDF11B8",
+   "lugar": "Tropicante Infernal – Peña en Club Paraguay"
+  },
+  {
+   "fecha_cargada": "0206-07-23",
+   "titulo": "Candlelight: Coldplay & Ed Sheeran",
+   "lugar": "Studio Theater"
+  },
+  {
+   "fecha_cargada": "0122-01-01",
+   "titulo": "",
+   "lugar": "HOYTejiendo arte en el Tejeda"
+  },
+  {
+   "fecha_cargada": "0299-01-01",
+   "titulo": "FCF-B0424701",
+   "lugar": "Charla informativa sobre Movilidad Estudiantil Internacional y Doble Titulación."
+  },
+  {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "",
+   "lugar": ""
+  },
+  {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "",
+   "lugar": ""
   },
   {
    "fecha_cargada": "0206-10-30",
