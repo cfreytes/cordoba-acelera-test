@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T12:02-03:00",
+ "actualizado": "2026-12-20T21:11-03:00",
  "eventos": [
   {
    "fecha": "2027-02-18",
@@ -45,17 +45,22 @@
   },
   {
    "fecha_cargada": "1969-12-31",
-   "titulo": "",
+   "titulo": "#ERROR!",
    "lugar": ""
-  },
-  {
-   "fecha_cargada": "0651-03-01",
-   "titulo": "TCB-EFDF11B8",
-   "lugar": "Tropicante Infernal – Peña en Club Paraguay"
   },
   {
    "fecha_cargada": "1969-12-31",
    "titulo": "Gabriel Rolon \"Palabra Plena\"",
+   "lugar": ""
+  },
+  {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "",
+   "lugar": ""
+  },
+  {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "",
    "lugar": ""
   },
   {
@@ -64,14 +69,29 @@
    "lugar": "Córdoba Clásica – Concierto de apertura (Pablo Rocchietti)"
   },
   {
+   "fecha_cargada": "0651-03-01",
+   "titulo": "TCB-EFDF11B8",
+   "lugar": "Tropicante Infernal – Peña en Club Paraguay"
+  },
+  {
    "fecha_cargada": "1969-12-31",
    "titulo": "",
    "lugar": ""
   },
   {
-   "fecha_cargada": "0299-01-01",
-   "titulo": "FCF-B0424701",
-   "lugar": "Charla informativa sobre Movilidad Estudiantil Internacional y Doble Titulación."
+   "fecha_cargada": "1969-12-31",
+   "titulo": "#REF!",
+   "lugar": ""
+  },
+  {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "",
+   "lugar": ""
+  },
+  {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "",
+   "lugar": ""
   },
   {
    "fecha_cargada": "0206-07-23",
@@ -84,6 +104,16 @@
    "lugar": ""
   },
   {
+   "fecha_cargada": "0122-01-01",
+   "titulo": "",
+   "lugar": "HOYTejiendo arte en el Tejeda"
+  },
+  {
+   "fecha_cargada": "1130-01-01",
+   "titulo": "",
+   "lugar": "HOYTaller Moto Puma: Carburación y puesta a punto"
+  },
+  {
    "fecha_cargada": "1969-12-31",
    "titulo": "",
    "lugar": ""
@@ -92,6 +122,11 @@
    "fecha_cargada": "1969-12-31",
    "titulo": "",
    "lugar": ""
+  },
+  {
+   "fecha_cargada": "1955-01-01",
+   "titulo": "",
+   "lugar": "ESPACIO CULTURAL MUSEO DE LAS MUJERES"
   },
   {
    "fecha_cargada": "1969-12-31",
@@ -109,48 +144,13 @@
    "lugar": "El Tigueraje – Segunda Edición con Anita B Queen"
   },
   {
-   "fecha_cargada": "1955-01-01",
-   "titulo": "",
-   "lugar": "ESPACIO CULTURAL MUSEO DE LAS MUJERES"
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "#ERROR!",
-   "lugar": ""
+   "fecha_cargada": "0299-01-01",
+   "titulo": "FCF-B0424701",
+   "lugar": "Charla informativa sobre Movilidad Estudiantil Internacional y Doble Titulación."
   },
   {
    "fecha_cargada": "1969-12-31",
    "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "1130-01-01",
-   "titulo": "",
-   "lugar": "HOYTaller Moto Puma: Carburación y puesta a punto"
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "0122-01-01",
-   "titulo": "",
-   "lugar": "HOYTejiendo arte en el Tejeda"
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "#REF!",
    "lugar": ""
   },
   {
