@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T23:32-03:00",
+ "actualizado": "2026-12-22T13:29-03:00",
  "eventos": [
   {
    "fecha": "2027-02-18",
@@ -40,22 +40,7 @@
  "a_revisar": [
   {
    "fecha_cargada": "1969-12-31",
-   "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "",
+   "titulo": "Gabriel Rolon \"Palabra Plena\"",
    "lugar": ""
   },
   {
@@ -64,13 +49,18 @@
    "lugar": "El Tigueraje – Segunda Edición con Anita B Queen"
   },
   {
+   "fecha_cargada": "0323-01-01",
+   "titulo": "TCB-A73A14CD",
+   "lugar": "Córdoba Clásica – Concierto de apertura (Pablo Rocchietti)"
+  },
+  {
    "fecha_cargada": "1969-12-31",
    "titulo": "",
    "lugar": ""
   },
   {
    "fecha_cargada": "1969-12-31",
-   "titulo": "Gabriel Rolon \"Palabra Plena\"",
+   "titulo": "",
    "lugar": ""
   },
   {
@@ -84,14 +74,9 @@
    "lugar": ""
   },
   {
-   "fecha_cargada": "0323-01-01",
-   "titulo": "TCB-A73A14CD",
-   "lugar": "Córdoba Clásica – Concierto de apertura (Pablo Rocchietti)"
-  },
-  {
-   "fecha_cargada": "1130-01-01",
+   "fecha_cargada": "1969-12-31",
    "titulo": "",
-   "lugar": "HOYTaller Moto Puma: Carburación y puesta a punto"
+   "lugar": ""
   },
   {
    "fecha_cargada": "1969-12-31",
@@ -99,9 +84,34 @@
    "lugar": ""
   },
   {
+   "fecha_cargada": "1955-01-01",
+   "titulo": "",
+   "lugar": "ESPACIO CULTURAL MUSEO DE LAS MUJERES"
+  },
+  {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "",
+   "lugar": ""
+  },
+  {
+   "fecha_cargada": "0206-07-23",
+   "titulo": "Candlelight: Coldplay & Ed Sheeran",
+   "lugar": "Studio Theater"
+  },
+  {
    "fecha_cargada": "0299-01-01",
    "titulo": "FCF-B0424701",
    "lugar": "Charla informativa sobre Movilidad Estudiantil Internacional y Doble Titulación."
+  },
+  {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "",
+   "lugar": ""
+  },
+  {
+   "fecha_cargada": "0122-01-01",
+   "titulo": "",
+   "lugar": "HOYTejiendo arte en el Tejeda"
   },
   {
    "fecha_cargada": "0206-07-04",
@@ -109,9 +119,9 @@
    "lugar": "Medio Tono Club de Música"
   },
   {
-   "fecha_cargada": "0206-07-23",
-   "titulo": "Candlelight: Coldplay & Ed Sheeran",
-   "lugar": "Studio Theater"
+   "fecha_cargada": "1130-01-01",
+   "titulo": "",
+   "lugar": "HOYTaller Moto Puma: Carburación y puesta a punto"
   },
   {
    "fecha_cargada": "1969-12-31",
@@ -125,28 +135,18 @@
   },
   {
    "fecha_cargada": "1969-12-31",
-   "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "1969-12-31",
    "titulo": "#ERROR!",
    "lugar": ""
   },
   {
-   "fecha_cargada": "0122-01-01",
+   "fecha_cargada": "1969-12-31",
    "titulo": "",
-   "lugar": "HOYTejiendo arte en el Tejeda"
+   "lugar": ""
   },
   {
-   "fecha_cargada": "1955-01-01",
+   "fecha_cargada": "1969-12-31",
    "titulo": "",
-   "lugar": "ESPACIO CULTURAL MUSEO DE LAS MUJERES"
+   "lugar": ""
   },
   {
    "fecha_cargada": "1969-12-31",
