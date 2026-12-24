@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T13:17-03:00",
+ "actualizado": "2026-12-23T22:09-03:00",
  "eventos": [
   {
    "fecha": "2027-02-18",
@@ -40,23 +40,8 @@
  "a_revisar": [
   {
    "fecha_cargada": "1969-12-31",
-   "titulo": "",
+   "titulo": "Gabriel Rolon \"Palabra Plena\"",
    "lugar": ""
-  },
-  {
-   "fecha_cargada": "0651-03-01",
-   "titulo": "TCB-EBB106D4",
-   "lugar": "El Tigueraje – Segunda Edición con Anita B Queen"
-  },
-  {
-   "fecha_cargada": "0651-03-01",
-   "titulo": "TCB-EFDF11B8",
-   "lugar": "Tropicante Infernal – Peña en Club Paraguay"
-  },
-  {
-   "fecha_cargada": "0206-07-23",
-   "titulo": "Candlelight: Coldplay & Ed Sheeran",
-   "lugar": "Studio Theater"
   },
   {
    "fecha_cargada": "0206-07-04",
@@ -64,28 +49,13 @@
    "lugar": "Medio Tono Club de Música"
   },
   {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "#ERROR!",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "1955-01-01",
-   "titulo": "",
-   "lugar": "ESPACIO CULTURAL MUSEO DE LAS MUJERES"
-  },
-  {
-   "fecha_cargada": "0122-01-01",
-   "titulo": "",
-   "lugar": "HOYTejiendo arte en el Tejeda"
+   "fecha_cargada": "0651-03-01",
+   "titulo": "TCB-EFDF11B8",
+   "lugar": "Tropicante Infernal – Peña en Club Paraguay"
   },
   {
    "fecha_cargada": "1969-12-31",
-   "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "",
+   "titulo": "#REF!",
    "lugar": ""
   },
   {
@@ -105,22 +75,7 @@
   },
   {
    "fecha_cargada": "1969-12-31",
-   "titulo": "Gabriel Rolon \"Palabra Plena\"",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "1969-12-31",
    "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "#REF!",
    "lugar": ""
   },
   {
@@ -139,9 +94,54 @@
    "lugar": ""
   },
   {
+   "fecha_cargada": "0651-03-01",
+   "titulo": "TCB-EBB106D4",
+   "lugar": "El Tigueraje – Segunda Edición con Anita B Queen"
+  },
+  {
+   "fecha_cargada": "1955-01-01",
+   "titulo": "",
+   "lugar": "ESPACIO CULTURAL MUSEO DE LAS MUJERES"
+  },
+  {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "",
+   "lugar": ""
+  },
+  {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "",
+   "lugar": ""
+  },
+  {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "",
+   "lugar": ""
+  },
+  {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "#ERROR!",
+   "lugar": ""
+  },
+  {
    "fecha_cargada": "0299-01-01",
    "titulo": "FCF-B0424701",
    "lugar": "Charla informativa sobre Movilidad Estudiantil Internacional y Doble Titulación."
+  },
+  {
+   "fecha_cargada": "0122-01-01",
+   "titulo": "",
+   "lugar": "HOYTejiendo arte en el Tejeda"
+  },
+  {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "",
+   "lugar": ""
+  },
+  {
+   "fecha_cargada": "0206-07-23",
+   "titulo": "Candlelight: Coldplay & Ed Sheeran",
+   "lugar": "Studio Theater"
   },
   {
    "fecha_cargada": "1969-12-31",
