@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T13:13-03:00",
+ "actualizado": "2026-12-25T21:54-03:00",
  "eventos": [
   {
    "fecha": "2027-02-18",
@@ -39,13 +39,13 @@
  ],
  "a_revisar": [
   {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "#ERROR!",
-   "lugar": ""
+   "fecha_cargada": "0651-03-01",
+   "titulo": "TCB-EBB106D4",
+   "lugar": "El Tigueraje – Segunda Edición con Anita B Queen"
   },
   {
    "fecha_cargada": "1969-12-31",
-   "titulo": "",
+   "titulo": "Gabriel Rolon \"Palabra Plena\"",
    "lugar": ""
   },
   {
@@ -64,38 +64,8 @@
    "lugar": ""
   },
   {
-   "fecha_cargada": "0206-07-23",
-   "titulo": "Candlelight: Coldplay & Ed Sheeran",
-   "lugar": "Studio Theater"
-  },
-  {
    "fecha_cargada": "1969-12-31",
    "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "0299-01-01",
-   "titulo": "FCF-B0424701",
-   "lugar": "Charla informativa sobre Movilidad Estudiantil Internacional y Doble Titulación."
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "0206-07-04",
-   "titulo": "Adrián Abonizio - Laboratorio de canciones",
-   "lugar": "Medio Tono Club de Música"
-  },
-  {
-   "fecha_cargada": "1130-01-01",
-   "titulo": "",
-   "lugar": "HOYTaller Moto Puma: Carburación y puesta a punto"
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "#REF!",
    "lugar": ""
   },
   {
@@ -105,22 +75,12 @@
   },
   {
    "fecha_cargada": "1969-12-31",
-   "titulo": "",
+   "titulo": "#ERROR!",
    "lugar": ""
   },
   {
    "fecha_cargada": "1969-12-31",
    "titulo": "",
-   "lugar": ""
-  },
-  {
-   "fecha_cargada": "0651-03-01",
-   "titulo": "TCB-EBB106D4",
-   "lugar": "El Tigueraje – Segunda Edición con Anita B Queen"
-  },
-  {
-   "fecha_cargada": "1969-12-31",
-   "titulo": "Gabriel Rolon \"Palabra Plena\"",
    "lugar": ""
   },
   {
@@ -134,11 +94,31 @@
    "lugar": "Córdoba Clásica – Concierto de apertura (Pablo Rocchietti)"
   },
   {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "#REF!",
+   "lugar": ""
+  },
+  {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "",
+   "lugar": ""
+  },
+  {
    "fecha_cargada": "0651-03-01",
    "titulo": "TCB-EFDF11B8",
    "lugar": "Tropicante Infernal – Peña en Club Paraguay"
   },
   {
+   "fecha_cargada": "1130-01-01",
+   "titulo": "",
+   "lugar": "HOYTaller Moto Puma: Carburación y puesta a punto"
+  },
+  {
+   "fecha_cargada": "0299-01-01",
+   "titulo": "FCF-B0424701",
+   "lugar": "Charla informativa sobre Movilidad Estudiantil Internacional y Doble Titulación."
+  },
+  {
    "fecha_cargada": "1969-12-31",
    "titulo": "",
    "lugar": ""
@@ -147,6 +127,26 @@
    "fecha_cargada": "1969-12-31",
    "titulo": "",
    "lugar": ""
+  },
+  {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "",
+   "lugar": ""
+  },
+  {
+   "fecha_cargada": "1969-12-31",
+   "titulo": "",
+   "lugar": ""
+  },
+  {
+   "fecha_cargada": "0206-07-23",
+   "titulo": "Candlelight: Coldplay & Ed Sheeran",
+   "lugar": "Studio Theater"
+  },
+  {
+   "fecha_cargada": "0206-07-04",
+   "titulo": "Adrián Abonizio - Laboratorio de canciones",
+   "lugar": "Medio Tono Club de Música"
   },
   {
    "fecha_cargada": "1969-12-31",
